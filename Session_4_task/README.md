@@ -9,3 +9,4 @@ Requirements:
 6. Two round buttons: (minus to decrease, plus to increase)
 7. Use setState() so the count updates instantly.
 
+![app-design](e9834d98-7b2a-4045-b2b8-9b04c5d4fc22.jpeg)
