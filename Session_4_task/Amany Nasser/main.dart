@@ -63,7 +63,9 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
                   icon: Icon(Icons.add),
                   onPressed: () {
                     setState(() {
-                      _cups++;
+                      if(_cups<8){
+                      _cups++; 
+                      }
                     });
                   },
                 ),
