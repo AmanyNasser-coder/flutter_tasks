@@ -32,8 +32,7 @@ class ProfileScreen extends StatelessWidget {
               color: Colors.blue,
             ),
 
-            // 2. Profile Picture
-            Positioned(
+               Positioned(
               top: MediaQuery.of(context).size.height * 0.3 - 60,
               left: 0,
               right: 0,
@@ -59,8 +58,7 @@ class ProfileScreen extends StatelessWidget {
                 ),
               ),
             ),
-
-            // 3. User Name
+        
             Positioned(
               top: MediaQuery.of(context).size.height * 0.3 + 75,
               left: 0,
